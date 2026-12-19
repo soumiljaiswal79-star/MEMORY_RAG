@@ -1,0 +1,9 @@
+# Optional production AI/RAG & database drivers.
+# Recommended Python 3.11-3.13 (or use Docker Compose).
+psycopg[binary]>=3.2.0
+qdrant-client>=1.12.0
+neo4j>=5.26.0
+google-genai>=1.0.0
+openai>=1.55.0
+sentence-transformers>=3.3.0
+llama-index-core>=0.12.0
